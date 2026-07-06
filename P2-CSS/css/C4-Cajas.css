@@ -1,0 +1,175 @@
+
+/*------------------------------------------------------------------------
+--------------------------------------------------------------------------
+    1-  CAJAS
+--------------------------------------------------------------------------
+------------------------------------------------------------------------*/
+.caja{
+    background-color:  blueviolet;
+
+    width: 150px; /*50%*/
+    height: 150px;
+
+    margin: 25px;
+    padding: 25px;
+
+    box-sizing: content-box;    /*el tamaño aumentara con las propiedades*/
+    box-sizing: border-box;     /*el tamaño se mantiene*/
+}
+
+
+
+
+
+
+/*------------------------------------------------------------------------
+--------------------------------------------------------------------------
+    2-  BORDES
+--------------------------------------------------------------------------
+------------------------------------------------------------------------*/
+.caja--2{
+    border-width: 5px;
+    border-style: solid;
+    border-color: black;
+    border-radius: 20px;   
+}
+
+.caja--2{
+    border: none;/*Quita el borde*/
+    border: 5px solid black;
+    border-radius: 20px;
+}
+
+.caja--3{
+    border-top: 5px solid black;
+    border-bottom: 5px solid black;
+}
+
+.caja--3{
+    outline-width: 10px;    /*Ancho*/
+    outline-color: #f00;  /*Color*/
+    outline-style: solid;   /*Estilo lineal*/
+    outline-offset: 10px;   /*Distancia entre el objeto y el borde*/
+
+    outline: 4px solid #fa0;
+    outline-offset: 10px;
+}
+
+
+
+
+
+/*------------------------------------------------------------------------
+--------------------------------------------------------------------------
+    3-  COLORES
+--------------------------------------------------------------------------
+------------------------------------------------------------------------*/
+.caja--4{
+    background-color: rgb(255, 0, 0,0.5);   /*Con Opacidad*/
+    background-color: rgb(255, 0, 0); 
+}
+
+/*Hexadecimal 
+(0-15) = (0 1 2 3 4 5 6 7 8 9 a b c d e f)*/
+.caja--5{
+    background-color: #f00a;                /*Con Opacidad*/
+    background-color: #f00;
+}
+
+/*  Primer  Numero = RGB(0-120-240)El Color o Tono, va en funcion a los 360°
+    Segundo Numero = Saturacion
+    Tercer  Numero = Luminosidad
+*/
+.caja--6{
+    background: hsl(0, 100%, 10%);
+}
+
+
+
+
+
+
+/*------------------------------------------------------------------------
+--------------------------------------------------------------------------
+    4-  GRADIANTES
+--------------------------------------------------------------------------
+------------------------------------------------------------------------*/
+.caja--7{
+    background: radial-gradient (#acf, #a5f);
+    background: conic-gradient  (#acf, #a5f);
+    background: linear-gradient (#acf, #a5f);
+    rotate: 90deg;
+}
+
+.caja--8{
+    background: linear-gradient(to left, #acf, #a5f);
+}
+
+
+
+
+
+/*------------------------------------------------------------------------
+--------------------------------------------------------------------------
+    5-  FONDOS
+--------------------------------------------------------------------------
+------------------------------------------------------------------------*/
+
+/*PARA ETIQUETAS IMG*/
+.caja--9{         
+    width: 150px;
+    height: 150px;
+    margin: 0 25px;
+    
+    background-color: #202020;
+
+    object-fit: none;       /*La imagen tendra su tamaño original*/
+    object-fit: fill;       /*Distribuye toda la imagen (ancho, alto)*/
+    object-fit: cover;      /*Se adapta al ancho o alto (la mededia minima)*/
+    object-fit: contain;    /*Hara que la img entre, despues repite*/
+}
+
+/*PARA IMG COMO FONDO*/
+.caja--10{
+    background: url(https://i.pinimg.com/736x/98/c8/72/98c872fafae61c9436fd3445731b084c.jpg);
+
+    background-size: 100px;
+    background-size: 100%;
+
+    background-size: auto;      /*La imagen tendra su tamaño original*/
+    background-size: cover;     /*Se adapta al ancho o alto (la mededia minima)*/
+    background-size: contain;   /*Hara que la img entre, despues repite*/
+
+    background-position : center;
+    background-repeat   : repeat-x;     /*Solo se repetira en el eje (x) */
+    background-repeat   : repeat-y;     /*Solo se repetira en el eje (y) */
+    background-repeat   : no-repeat;
+    background-color    : #202020;
+}
+
+
+
+
+
+
+/*------------------------------------------------------------------------
+--------------------------------------------------------------------------
+    5-  SOMBRAS
+--------------------------------------------------------------------------
+------------------------------------------------------------------------*/
+.caja--11, .caja--12{
+    background-color: #fa0;
+}
+
+.caja--11{
+    /*X, Y, desenfoque, expancion, color*/
+    box-shadow: 0px 0px 30px 0px #f44;
+}
+
+.caja--12{
+    /*X, Y, desenfoque, expancion, color*/
+    box-shadow: 30px 30px 30px 0px #f44a;
+}
+
+
+

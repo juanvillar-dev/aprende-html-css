@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Descripción breve y relevante de la página para SEO y accesibilidad.">
+    <meta name="keywords"       content="ventas, tv, monitor, consolas, perifericos">
+
+    <title>Formulario</title>
+
+    <!-- Enlaces a estilos y recursos -->
+    <link rel="stylesheet" href="../P1-HTML/css/C00-EsteticaBasica-A.css">
+    <link rel="stylesheet" href="../P1-HTML/css/C4-Formulario.css">
+    <link rel="icon" href="imagen.png" type="image/png">
+    <script src="script.js" defer></script>
+</head>
+<body>
+<main>
+
+
+
+
+
+
+
+<form action="/procesar" method="post" enctype="multipart/form-data">
+
+    <!--DATOS PERSONALES-->
+    <fieldset>
+        <legend>DATOS PERSONALES</legend>
+
+        <label for="nombre">    Nombre completo:</label>
+        <input id ="nombre"     type="text"     name="txt_nombre"   placeholder="Aaaa Bbbb Cccc Dddd">
+
+        <label for="correo">    Correo electrónico:</label>
+        <input id ="correo"     type="email"    name="txt_correo"   placeholder="correo@email.com" required>
+
+        <label for="password">  Contraseña:</label>
+        <input id ="password"   type="password" name="txt_password" minlength="5" maxlength="10">
+
+        <label for="edad">      Edad:</label>
+        <input id ="edad"       type="number"   name="txt_edad"     min="18" max="150">
+
+        <label for="telefono">  Teléfono:</label>
+        <input id ="telefono"   type="tel"      name="txt_telefono" pattern="[0-9]{9}">
+
+
+        <label for="telefono">  Teléfono:</label>
+        <input id ="telefono"   type="tel"      name="telefono"     pattern="[0-9]{9}" 
+               aria-describedby="ayuda-telefono">
+        <small id ="ayuda-telefono">Solo números, 9 dígitos.</small>
+
+        <label for="nacimiento">Fecha de nacimiento:</label>
+        <input id ="nacimiento" type="date"     name="txt_nacimiento">
+
+    </fieldset>
+
+
+
+
+    <!--PREFERENCIAS-->
+    <fieldset>
+        <legend>PREFERENCIAS</legend>
+        
+        <label>Género</label>
+        <label> <input type="radio"     name="txt_genero"   value="Masculino">Masculino   </label>
+        <label> <input type="radio"     name="txt_genero"   value="Femenino" >Femenino    </label>
+        <label> <input type="radio"     name="txt_genero"   value="Otro"     >Otro        </label>
+        
+        
+        <label>Intereses</label>
+
+        <label> <input type="checkbox"  name="txt_interes"  value="tecnologia">Tecnología</label>
+        <label> <input type="checkbox"  name="txt_interes"  value="deporte"   >Deporte</label>
+        <label> <input type="checkbox"  name="txt_interes"  value="musica"    >Música</label>
+
+        <label for="color">Color favorito:</label>
+        <input id ="color"type="color"  name="txt_color">
+        
+        <label for="rango">Nivel de experiencia (0-10):</label>
+        <input id ="rango" type="range" name="txt_experiencia" min="0" max="10" step="1">
+
+    </fieldset>
+
+
+
+
+    <!--INFORMACION ADICIONAL-->
+    <fieldset>
+        <legend>Información adicional</legend>
+
+        <label  for="pais">País:</label>
+        <select id ="pais" name="txt_pais" aria-required="true">
+            <option value=""  > Seleccione..</option>
+            <option value="pe"> Perú        </option>
+            <option value="mx"> México      </option>
+            <option value="es"> España      </option>
+        </select>
+
+
+        <label for="archivo">Subir foto de perfil:</label>
+        <input id="archivo" type="file" name="txt_archivo" accept="image/*">
+
+
+        <label    for="biografia" >Biografía:</label>
+        <textarea id ="biografia" name="biografia" rows="5" maxlength="500" placeholder="Escribe algo..."></textarea>
+    </fieldset>
+
+
+
+
+
+
+    <!-- Botones -->
+    <!-- Opción 1: input submit (solo texto plano) -->
+    <input type="submit" value="Registrar">
+
+    <!-- Opción 2: button submit (puede contener HTML interno, como iconos) -->
+    <button type="submit">
+        Registrar
+        <img src="https://cdn-icons-png.flaticon.com/512/1828/1828640.png" alt="" width="16" height="16">
+    </button>
+
+
+</form>
+
+
+
+</main>    
+</body>
+</html>
+

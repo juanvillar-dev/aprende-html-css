@@ -1,0 +1,130 @@
+
+/*------------------------------------------------------------------------
+--------------------------------------------------------------------------
+    00-  IGNORAR-LA PRIMIRESA SECCION, ES SOLO ESTETICA
+--------------------------------------------------------------------------
+------------------------------------------------------------------------*/
+body{
+    margin: 0;
+    padding: 0;
+    background: #d0d4d8;
+    color: #202428;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+
+main{
+    max-width: 1200px;
+    width: 100%;
+    background-color: #f0f4f8;
+    margin: auto;
+    box-sizing: border-box;
+    padding: 3em;
+}
+
+section{
+    display: block;
+    box-sizing: border-box;
+    margin: 3em 0;
+}
+
+div{
+    color: #f0f4f8;
+}
+
+ul{
+    padding: 2em;
+}
+li{
+    margin: 1em;
+}
+
+.contenedor-1{
+    box-shadow: 0 0 20px #0004;
+    border-radius: 20px;
+}
+p{
+    text-align: justify;
+}
+
+
+
+
+
+
+/*------------------------------------------------------------------------
+--------------------------------------------------------------------------
+    1-  ENLACES
+--------------------------------------------------------------------------
+------------------------------------------------------------------------*/
+a:visited{              /*ENLACES VISITADOS*/
+    color: #88f;
+}
+/*ENLACES NO VISITADOS*/
+a:link{
+    color: #f88;
+}
+
+
+
+
+
+
+
+
+/*------------------------------------------------------------------------
+--------------------------------------------------------------------------
+    2-  ELEMENTO DESPLEGABLE
+--------------------------------------------------------------------------
+------------------------------------------------------------------------*/
+summary{
+    background-color: #fa5;
+    color: #e0e4e8;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+details{
+    background-color: #f0f4f8;
+}
+
+details > p {
+    padding: 0 2em 2em 2em;
+}
+
+details[open]{      /*Cuando esta desplegado*/
+    background-color: #fdb;
+}
+
+
+
+
+
+
+
+
+/*------------------------------------------------------------------------
+--------------------------------------------------------------------------
+    3-  TABLAS
+--------------------------------------------------------------------------
+------------------------------------------------------------------------*/
+table{
+    width: 100%;
+    padding: 5%;
+    border-spacing: 0px;
+}
+
+table :is(th, td){
+    border: none;
+    border-bottom: 1px solid #aaa;
+
+    padding: 1em 1em;
+    text-align: center;
+}
+
+table .fila-footer{
+    border: none;
+}
+
+
+

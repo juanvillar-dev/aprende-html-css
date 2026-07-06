@@ -1,0 +1,46 @@
+form{
+    background-color: #fff;
+    box-shadow: 0 0 20px 20px #3452;
+    border-radius: 50px;
+
+    box-sizing: border-box;
+    margin: auto;
+    padding: 10px 0;
+
+    max-width: 700px;
+}
+
+
+fieldset{
+    box-sizing: border-box;
+    margin: 3em;
+    padding: 1em 3em 3em 3em;
+    
+    border-radius: 1em;
+    border: 2px solid #d0d4d8;
+}
+
+textarea, select, input:not([type="radio"], [type="checkbox"], [type="color"], [type="submit"]){
+    background-color: #eee;
+    display: block;
+
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0.5em 1.5em;
+
+    border-radius: 0.5em;
+    border: 1px solid #d0d4d8;
+
+    font-size: 1.2em;
+}
+
+label:has(input[type="radio"], input[type="checkbox"]){
+    font-weight: 400;
+}
+
+
+label{
+    display: block;
+    margin: 1.5em 0 0.3em 0;
+    font-weight: bolder;
+}

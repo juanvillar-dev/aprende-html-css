@@ -1,0 +1,81 @@
+
+.barra{
+    background-color: #202428;
+    width: calc(100%-4em);
+    height: 4em;
+    border-radius: 1em;
+    margin: 2em;
+}
+
+.barra .relleno{
+    background-color: #5cf;
+    height: 100%;
+    border-radius: 1em;
+}
+
+
+
+
+
+
+
+/*------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------
+    01 - TRANSICIONES
+--------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------*/
+/*--EJEMPLO 1------------------------------------------------------------------------*/
+.barra-1 .relleno{
+    width: 10%;
+    transition: width 1s;
+}
+
+.barra-1:hover .relleno{
+    width: 100%;
+}
+
+
+
+
+
+/*--EJEMPLO 2------------------------------------------------------------------------*/
+.barra-2 .relleno{
+    width: 10%;
+    transition-property: width;         /*Define que propiedad CSS será animada*/
+    transition-duration: 1s;            /*Tiempo que tarda la transición*/
+    transition-delay: 2s;               /*Curva de aceleración*/
+    transition-timing-function: ease;   /*Tiempo antes de que empiece la transición*/
+}
+
+.barra-2:hover .relleno{    
+    width: 100%;
+}
+
+
+
+
+/*--EJEMPLO 3------------------------------------------------------------------------*/
+.barra-3 .relleno{
+    width: 10%;
+    transition: width 1s ease 2s;
+}
+.barra-3:hover .relleno{
+    width: 100%;
+}
+
+
+
+
+
+/*--EJEMPLO 4------------------------------------------------------------------------*/
+.barra-4 .relleno{
+    width: 10%;
+    transition: width 1s steps(10); /*Especifica fotogramas de la animación*/
+}
+
+.barra-4:hover .relleno{
+    width: 100%;
+}
+
+
+

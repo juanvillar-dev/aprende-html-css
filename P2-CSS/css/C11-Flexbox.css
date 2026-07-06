@@ -1,0 +1,45 @@
+/*------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------
+    00-  ALINEACION
+--------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------*/
+
+/*--EJE PRINCIPAL | cual sera la distancia entre elementos?*/
+.contenedor--1{
+    display: flex;
+    flex-flow: row wrap;
+
+    justify-content: start;
+    justify-content: end;
+    justify-content: center;
+
+    justify-content: space-between;
+    justify-content: space-around;
+    justify-content: space-evenly;
+}
+
+
+
+/*--EJE SECUNDARIO | cual sera la distancia entre elementos?*/
+.contenedor--2{
+    display: flex;
+    flex-flow: row wrap;
+    height: 700px;
+
+    align-items: stretch;
+    align-items: start;
+    align-items: end;
+    align-items: center;
+}
+
+
+
+/*--EJES COMBINADOS*/
+.contenedor--3{
+    display: flex;
+    flex-flow: row wrap;
+    height: 700px;
+
+    justify-content: center;
+    align-items: center;
+}

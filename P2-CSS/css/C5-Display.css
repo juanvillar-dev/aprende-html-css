@@ -1,0 +1,86 @@
+
+
+/*------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------
+    01-  INLINE                 Ocupa el ancho neceasrio, elemento lineal 
+--------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------*/
+
+.link--A{
+    display : inline;
+    background-color: #fa0;
+    margin  : 1em   ;           /*Solo agrega margen a los costados*/
+    width   : 500px ;           /*Omite parametros de ancho o alto*/
+}
+
+
+
+
+
+
+/*------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------
+    02-  BLOCK                  Ocupa todo el ancho disponible, elemento bloque     
+--------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------*/
+
+.link--B{
+    display : block;
+    background-color: #5af;   
+    margin: 1em;                /*El margen se agrega por todos lados*/
+}
+
+.link--B3, .link--B4{
+    width: 150px;                 /*Respeta parametros de ancho o alto*/
+    height: 150px;
+}
+
+
+
+
+
+
+/*------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------
+    03-  INLINE BLOCK           Comparte la conducta de INLINE y BlLOCK  
+--------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------*/
+
+.link--C{
+    display: inline-block;
+    background-color: #70c;
+    margin: 1em;                /*El margen se agrega por todos lados*/
+}
+
+.link--C1, .link--C2{
+    width: 150px;               /*Respeta parametros de ancho o alto*/
+    height: 150px;
+}
+
+
+
+
+
+
+/*------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------
+    03-  FLEX           Comparte la conducta de INLINE y BlLOCK  
+--------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------*/
+ 
+.contenedor--D{
+    display: flex;
+
+    flex-direction: row;        /* De izquierda a derecha (Orden de lectura, varia)*/
+    flex-wrap: wrap;            /* Permite que los hijos bajen de línea */
+    
+    gap: 25px;                  /*Espacio entre celdas*/
+    justify-content: center;
+}
+
+.link--D{    
+    width: 150px;               
+    height: 150px;
+    
+    background-color: #5a5;
+}

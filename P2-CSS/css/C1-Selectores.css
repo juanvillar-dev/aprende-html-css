@@ -1,0 +1,84 @@
+
+/*------------------------------------------------------------------------
+--------------------------------------------------------------------------
+    1-  SELECTORES
+--------------------------------------------------------------------------
+------------------------------------------------------------------------*/
+/*Llamar etiquetas, se aplican a todas del mismo tipo*/
+li{
+    color: #38a;
+    font-size: 1.2em;
+}
+
+strong{
+    text-transform: uppercase;
+    color: #55a;
+}
+
+.extra{
+    color: #fa0;
+}
+
+.mensaje{
+    color: #5a5;
+    font-weight: bolder;
+}
+
+
+
+
+
+/*------------------------------------------------------------------------
+--------------------------------------------------------------------------
+    2-  SELECTORES COMBINADO
+--------------------------------------------------------------------------
+------------------------------------------------------------------------*/
+/*SELECTOR DESCENDIENTE:            (li) dentro de un (ol)*/
+ol li {
+    color: #000;
+}
+
+/*SELECTOR POR HIJO DIRECTO:        (b) como hijo directo de (li)*/
+li > b{
+    color: #5a5;
+    text-decoration: underline;
+}
+
+/*SELECTOR DE HERMANOS GENERALES:   todos los (p) despues de (mark)*/
+mark ~ p{
+    text-decoration: underline;
+}
+
+/*SELECTOR ADYACENTE                primer (p) despues de (h3)*/
+h3 + p{
+    font-weight: bolder;
+}
+
+
+
+
+
+
+
+
+/*------------------------------------------------------------------------
+--------------------------------------------------------------------------
+    3-  SELECTORES POR ATRIBUTO
+--------------------------------------------------------------------------
+------------------------------------------------------------------------*/
+input[type="email"]{
+    padding: 1em;
+    background: #afa;
+}
+
+/*Selecciona a la imagen*/
+img[src="https://i.pinimg.com/736x/98/c8/72/98c872fafae61c9436fd3445731b084c.jpg"]{
+    width: 300px;
+    height: 300px;
+    object-fit: contain;
+}
+
+/*Selecciona todas las imágenes cuyo src termine en .jpg o .jpeg */
+img[src$=".jpg"]{
+    background-color: #000;
+}

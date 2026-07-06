@@ -1,0 +1,36 @@
+@font-face{
+    font-family: "montserrat";  /*Especifica el nombre para aplicar*/
+    src: url(fuentes/Montserrat-Regular.ttf) format("truetype");
+    font-weight: 400;/*especifica el grosor para el numero*/
+}
+@font-face{
+    font-family: "montserrat";  /*Especifica el nombre para aplicar*/
+    src: url(fuentes/Montserrat-SemiBold.ttf) format("truetype");
+    font-weight: 900;
+}
+
+
+p{
+    color: gray;
+    font-family: Arial, Helvetica, sans-serif;
+    font-family: sans-serif;
+    font-family: monospace;
+
+    font-size       : 16px  ;           /* 16px es el tamaño promedio */
+    font-weight     : bold  ;           /* Grosor de letra, recomendado para poner negrita */
+    font-weight     : 700   ;           /* Grosor de letra, se puede poner en numero */
+    font-style      : italic;           /* Inclinar o no la letra */
+    
+    text-decoration : line-through  ;   /* subrayado en el texto */
+    text-align      : center    ;       /* Alineacion del texto */
+    text-align      : start     ;       /* La letra se alinea conforme a donde comienza a escribir */
+    text-transform  : uppercase ;       /* Poner en mayusculas o minusculas*/
+    
+    line-height     : 2.5       ;       /* Distancia entre lineas*/
+    letter-spacing  : 2px       ;       /* Dostamcoa emtre caracteres*/
+}
+
+h1{
+    font-family: montserrat; /*Aplicando la fuente importada(descargada en css o por link en html)*/
+    font-weight: 900;
+}

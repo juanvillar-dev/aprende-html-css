@@ -1,0 +1,123 @@
+
+.barra{
+    background-color: #505458;
+    width: calc(100%-4em);
+    height: 4em;
+    border-radius: 1em;
+    margin: 3em 0;
+}
+
+.barra .relleno{
+    background-color: #5af;
+    height: 100%;
+    border-radius: 1em;
+    width: 30%;
+}
+
+.contenedor{
+    min-height: 450px;
+}
+
+
+
+
+
+
+
+/*EJEMPLO 1----------------------------------------------------------------------*/
+.barra-1 .relleno{
+    animation-name: llenar-barra;           /*Nombre de la animacion*/
+    animation-duration: 2s;                 /*Duración total*/
+    animation-delay: 2s;                    /*Retardo antes de iniciar*/
+}
+
+@keyframes llenar-barra{
+    from{
+        width: 0%;
+    }
+    to{
+        width: 100%;
+    }
+}
+
+
+
+
+
+
+
+/*EJEMPLO 2----------------------------------------------------------------------*/
+.barra-2 .relleno{
+    animation-name      : llenar-barra-2;   /*Nombre de la animacion*/
+    animation-duration  : 2s;               /*Duración total*/
+    animation-delay     : 2s;               /*Retardo antes de iniciar*/
+    
+    animation-iteration-count: infinite;    /*Numero de repeticiones*/
+    animation-timing-function: ease-in-out; /*Curva de velocidad*/
+
+}
+
+@keyframes llenar-barra-2{
+    from{
+        width: 0%;
+    }
+    to{
+        width: 100%;
+    }
+}
+
+
+
+
+
+
+/*EJEMPLO 3----------------------------------------------------------------------*/
+.barra-3 .relleno{
+    animation-name: llenar-barra-3;
+    animation-duration: 2s;
+
+    animation-fill-mode: backwards;     /*Al finalizar se queda en 0%*/
+    animation-fill-mode: both;          /*Al finalizar se queda en 100%*/
+    animation-fill-mode: forwards;
+}
+
+@keyframes llenar-barra-3 {
+    from{
+        width: 0%;
+        background-color: #5af;
+    }
+    to{
+        width: 100%;
+        background-color: #fa0;
+    }
+}
+
+
+
+
+
+
+
+
+/*EJEMPLO 4----------------------------------------------------------------------*/
+.barra-4 .relleno{
+    animation-name: llenar-barra-4;
+    animation-duration: 2s;
+    
+    animation-direction: normal;        /*Animacion al normal*/
+    animation-direction: reverse;       /*Animacion al reves*/
+}
+
+
+.barra-4 .relleno:active{
+    animation-play-state: paused;      /*Cancela la animación*/
+}
+
+@keyframes llenar-barra-4{
+    from{
+        width: 0%;
+    }
+    to{
+        width: 100%;
+    }
+}

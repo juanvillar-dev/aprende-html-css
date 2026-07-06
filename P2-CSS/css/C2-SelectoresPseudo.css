@@ -1,0 +1,142 @@
+
+/*------------------------------------------------------------------------
+--------------------------------------------------------------------------
+    1-  PSEUDO-CLASES
+--------------------------------------------------------------------------
+------------------------------------------------------------------------*/
+
+#t1:hover{                      /*MOUSE ENCIMA*/
+    color: #fff;
+    background-color: #555;
+}
+
+#t2:active{                     /*MOUSE CLICK*/
+    color: #fff;
+    background-color: #555;
+}
+
+
+#t4:hover,
+#t5:hover,
+#t6:hover{                      /*SELECCIONA ELEMENTOS*/
+    color: #fff;
+    background-color: #fa0;
+}
+
+:is(#t4,#t5,#t6):hover{         /*SELECCIONA ELEMENTOS(MAS CORTO)*/
+    color: #fff;
+    background-color: #fa0;
+}
+
+
+:where(h3, h2):hover{           /*SELECCIONA ELEMENTOS(menimia especificidad)*/  
+    color: #0a0;              /*Cualquier regla mas especifica ganara*/
+}
+
+body:has(h3){                   /*SI CONTIENE EL ELEMENTO AFECTA AL CONTENEDOR*/
+    font-size: 1.2em;
+}
+
+
+
+
+
+li:first-child{                 /*SELECCIONA AL PRIMER ELEMENTO*/
+    color: #a0f;
+}
+
+li:last-child{                  /*SELECCIONA AL ULTIMO ELEMENTO*/
+    color: #a0f;
+}
+
+li:nth-child(3){                /*SELECCION AL ELEMENTO SEGUN #*/
+    color: #f80;
+}
+
+li:nth-child(2n){               /*SELECCION DE ELEMENTOS SALTANDO*/
+    color: #0a0;
+}
+
+
+
+
+
+input[type="checkbox"]:checked{
+    margin: 50px;
+}
+
+input:is([type="radio"], [type="checkbox"], [type="color"], [type="submit"]){
+    font-size: 1em;
+}
+
+
+input:valid{                    /*CASILLERO VALIDO*/       
+    color: #070;
+}
+
+input:invalid{                  /*CASILLERO INVALIDO*/        
+    color: #c55;
+}
+
+a:visited{                      /*ENLACES VISITADOS*/          
+    color: #070;
+}
+
+a:link{                         /*ENLACES NO VISITADOS*/        
+    color: #c55;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/*------------------------------------------------------------------------
+--------------------------------------------------------------------------
+    2-  PSEUDO-ELEMENTOS
+--------------------------------------------------------------------------
+------------------------------------------------------------------------*/
+
+p::first-letter{                /*PRIMERA LETRA*/
+    color: #0af;
+    font-size: 2em;
+}
+
+p::first-line{                  /*PRIMERA LINEA*/
+    color: #048;
+    font-weight: bolder;
+}
+
+p::selection{                   /*SELECCION*/
+    background-color: #ca0;
+    color: #fff;
+}
+
+*::selection{                   /*SELECCION EN TODA LA PAGINA*/
+    background-color: #ca0;
+    color: #fff;
+}
+
+input::placeholder{             /*TEXTO POR DEFECTO DEL INPUT*/
+    color: #a0f;
+}
+
+li::marker{                     
+    color: #c55;        
+}
+
+li::before{
+    content: "texto antes - ";
+    color: gray;
+}
+
+li::after{
+    content: " - texto despues";
+    color: gray;
+}

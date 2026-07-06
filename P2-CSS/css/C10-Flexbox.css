@@ -1,0 +1,68 @@
+/*------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------
+    DISTRIBUCION
+--------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------*/
+
+
+/*------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------
+    A-  ORDEN DE ITEMS
+--------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------*/
+.contenedor--1{
+    display: flex;
+    flex-direction: row;            /*De izquierda a derecha*/
+}
+
+.contenedor--2{
+    display: flex;
+    flex-direction: row-reverse;    /*De derecha a izquierda*/
+}
+
+.contenedor--3{
+    display: flex;
+    flex-direction: column;         /*De arriba a abajo*/
+}
+
+.contenedor--4{
+    display: flex;
+    flex-direction: column-reverse; /*De abajo a arriba*/
+}
+
+
+
+
+
+/*------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------
+    B-  ORDEN DE ITEMS
+--------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------*/
+.contenedor--5{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap-reverse;        /*Encaja de abajo a arriba*/
+    flex-wrap: wrap;                /*Encaja de arriba a abajo*/
+}
+
+
+.contenedor--6{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+
+    height: 400px;
+}
+
+.contenedor--7{
+    display: flex;
+    flex-flow: row wrap;            /*Lo mismo que el ejemplo 5*/
+}
+
+.contenedor--8{
+    display: flex;
+    flex-flow: column wrap;         /*Lo mismo que el ejemplo 6*/
+
+    height: 400px;
+}

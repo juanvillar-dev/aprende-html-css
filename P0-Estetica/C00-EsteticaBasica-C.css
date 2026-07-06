@@ -1,0 +1,57 @@
+
+/*------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------
+    00-  ES SOLO ESTETICA
+--------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------*/
+body{
+    background: #202428;
+    color: #f0f4f8;
+
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+
+    font-family: sans-serif;
+}
+
+main{
+    background-color: #404448;
+
+    max-width: 1200px;
+    width: 100%;
+    min-height: 100vh;
+
+    box-sizing: border-box;
+    margin: auto;
+    padding: 4em;
+}
+
+.contenedor{
+    background-color: #101418;
+    margin: 2em 0;
+    box-sizing: border-box;
+    border: 4px solid #404448;
+    min-height: 200px;
+}
+
+
+.item{
+    margin: 20px;
+    width: 150px;
+    height: 150px;
+
+    background: #303438;
+    color: #ffffff;
+    font-weight: bolder;
+    font-size: 3em;
+    text-align: center;
+}
+
+.contenedor .item:first-child{
+    background-color: #0af;
+}
+.contenedor .item:last-child{
+    background-color: #a0f;
+}
+
