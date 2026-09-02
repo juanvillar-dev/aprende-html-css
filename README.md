@@ -37,7 +37,7 @@ La intención es compartir ejemplos claros y aplicables para estudiantes y desar
 
 ## 👨‍💻 Autoría
 Creado por **Juan Villar**.  
-Los ejercicios son adaptaciones de retos públicos, rehechos únicamente con fines educativos =).
+Los ejercicios son adaptaciones de retos públicos, rehechos únicamente con fines educativos.
 
 ---
 
